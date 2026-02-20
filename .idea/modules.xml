@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Hands-on Worksheet 1/Hands-on Worksheet 1.iml" filepath="$PROJECT_DIR$/Hands-on Worksheet 1/Hands-on Worksheet 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Hands-on Worksheet 2/Hands-on Worksheet 2.iml" filepath="$PROJECT_DIR$/Hands-on Worksheet 2/Hands-on Worksheet 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Hands-on-Worksheet 3/Hands-on-Worksheet 3.iml" filepath="$PROJECT_DIR$/Hands-on-Worksheet 3/Hands-on-Worksheet 3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Hands-on-Worksheet 4/Hands-on-Worksheet 4.iml" filepath="$PROJECT_DIR$/Hands-on-Worksheet 4/Hands-on-Worksheet 4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Hands-on-Worksheet 7/Hands-on-Worksheet 7.iml" filepath="$PROJECT_DIR$/Hands-on-Worksheet 7/Hands-on-Worksheet 7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/java new.iml" filepath="$PROJECT_DIR$/.idea/java new.iml" />
+      <module fileurl="file://$PROJECT_DIR$/preamble 2 15.01.26/preamble 2 15.01.26.iml" filepath="$PROJECT_DIR$/preamble 2 15.01.26/preamble 2 15.01.26.iml" />
+      <module fileurl="file://$PROJECT_DIR$/preamble 2 15.01.26/preamble 3/preamble 3.iml" filepath="$PROJECT_DIR$/preamble 2 15.01.26/preamble 3/preamble 3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/preamble1 5.01.26/preamble1 5.01.26.iml" filepath="$PROJECT_DIR$/preamble1 5.01.26/preamble1 5.01.26.iml" />
+      <module fileurl="file://$PROJECT_DIR$/string-eg-try/string-eg-try.iml" filepath="$PROJECT_DIR$/string-eg-try/string-eg-try.iml" />
+    </modules>
+  </component>
+</project>
